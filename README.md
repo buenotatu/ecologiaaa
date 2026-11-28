@@ -12,4 +12,4 @@ Os artigos de orientação que me ajudarão durante o desenvolvimento do meu pro
 - Tutorial de reconhecimento de voz – Um tutorial que explica como usar o reconhecimento de voz em Python e como capturar a fala por meio de um microfone.
 - Documentação do SpeechRecognition – Documentação oficial que mostra como usar a biblioteca SpeechRecognition.
 - Documentação do PyAudio – Um guia para usar o PyAudio para gravar e capturar áudio usando um microfone.
-Se quiser, também posso simplificar o texto para parecer mais com uma tarefa escolar feita por um aluno. 😊
+
